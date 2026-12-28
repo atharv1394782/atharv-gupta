@@ -1,4 +1,4 @@
-a = float(input("Enter first number: "))
+c = float(input("Enter first number: "))
 operator = input("Enter operator (+, -, *, /): ")
 b = float(input("Enter second number: "))
 if operator == "+":
