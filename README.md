@@ -1,6 +1,6 @@
 # atharv-gupta
 Hi! I'm Atharv Gupta, a first-year college student interested in
-Computer Science, Artificial Intelligence, and Data Science.
+Computer Science, Artificial Intelligence, and Data Science
 
 ## About Me
 - First-year college student
